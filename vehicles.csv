@@ -1,0 +1,42 @@
+class,cylinders,displacement,drive,fuel_type,make,model,transmission,year
+two seater,4.0,2.0,rwd,gas,bmw,z4 sdrive28i,a,2015
+large car,6.0,3.0,awd,gas,bmw,740i xdrive,a,2017
+subcompact car,4.0,2.0,rwd,gas,bmw,430i convertible,a,2019
+subcompact car,4.0,2.0,rwd,gas,bmw,230i coupe,a,2020
+subcompact car,8.0,4.4,awd,gas,bmw,m8 competition coupe,a,2022
+subcompact car,4.0,2.0,rwd,gas,bmw,430i coupe,a,2024
+compact car,4.0,1.5,fwd,gas,toyota,yaris,a,2015
+midsize station wagon,4.0,1.8,fwd,gas,toyota,prius v,a,2017
+midsize car,6.0,3.5,fwd,gas,toyota,avalon,a,2019
+compact car,4.0,2.0,fwd,gas,toyota,corolla,a,2020
+compact car,4.0,1.8,fwd,gas,toyota,corolla,a,2022
+two seater,4.0,2.0,rwd,gas,toyota,gr supra,a,2024
+two seater,4.0,2.0,awd,gas,audi,tt roadster quattro,a,2015
+standard sport utility vehicle,6.0,3.0,awd,gas,audi,q7,a,2017
+standard sport utility vehicle,6.0,3.0,awd,gas,audi,q7,a,2019
+two seater,10.0,5.2,awd,gas,audi,r8 awd,a,2020
+two seater,10.0,5.2,awd,gas,audi,r8 coupe,a,2022
+subcompact car,5.0,2.5,awd,gas,audi,rs 3,a,2024
+small station wagon,4.0,1.5,fwd,gas,honda,fit,a,2015
+small pickup truck,6.0,3.5,fwd,gas,honda,ridgeline fwd,a,2017
+small pickup truck,6.0,3.5,fwd,gas,honda,ridgeline fwd,a,2019
+midsize car,4.0,1.5,fwd,gas,honda,insight,a,2020
+minivan,6.0,3.5,fwd,gas,honda,odyssey,a,2022
+small station wagon,4.0,2.0,awd,gas,honda,hr-v awd,a,2024
+large car,6.0,3.5,fwd,gas,ford,taurus fwd ffv,a,2015
+small sport utility vehicle,4.0,2.5,fwd,gas,ford,escape fwd,a,2017
+standard sport utility vehicle,6.0,3.5,fwd,gas,ford,flex fwd,a,2019
+special purpose vehicle,4.0,2.0,fwd,gas,ford,transit connect van 2wd,a,2020
+special purpose vehicle,4.0,2.5,fwd,gas,ford,transit connect van fwd,a,2022
+subcompact car,4.0,2.3,rwd,gas,ford,mustang performance package,a,2024
+large car,4.0,2.0,rwd,electricity,tesla,model s (85 kw-hr battery pack),a,2015
+large car,4.0,2.0,awd,electricity,tesla,model s awd - 60d,a,2017
+midsize car,4.0,2.0,rwd,electricity,tesla,model 3 mid range,a,2019
+midsize car,4.0,2.0,rwd,electricity,tesla,model 3 long range,a,2020
+midsize car,4.0,2.0,awd,electricity,tesla,model 3 long range awd,a,2022
+compact car,4.0,2.0,fwd,gas,volkswagen,gti,a,2015
+small sport utility vehicle,4.0,2.0,fwd,gas,volkswagen,tiguan,a,2017
+compact car,4.0,1.4,fwd,gas,volkswagen,jetta,a,2019
+small sport utility vehicle,4.0,2.0,fwd,gas,volkswagen,atlas cross sport,a,2020
+small sport utility vehicle,4.0,1.5,fwd,gas,volkswagen,taos,a,2022
+small sport utility vehicle,4.0,2.0,fwd,gas,volkswagen,atlas,a,2024
